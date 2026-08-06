@@ -97,17 +97,7 @@ function Footer() {
           <div className="footer__brand">
             <div className="footer__logo">
               <div className="footer__logo-icon">
-                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect width="40" height="40" rx="10" fill="url(#footerLogoGrad)" />
-                  <path d="M10 14h20M10 20h14M10 26h20" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
-                  <circle cx="28" cy="20" r="3" fill="white" />
-                  <defs>
-                    <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="40" y2="40">
-                      <stop stopColor="#FF7A00" />
-                      <stop offset="1" stopColor="#FF4500" />
-                    </linearGradient>
-                  </defs>
-                </svg>
+                <img src="/technova-favicon.svg" alt="TechNova Logo" style={{ width: '100%', height: '100%', display: 'block' }} />
               </div>
               <span className="footer__logo-text">
                 Tech<span className="footer__logo-accent">Nova</span>

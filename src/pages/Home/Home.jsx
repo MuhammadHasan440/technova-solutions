@@ -242,9 +242,9 @@ function Home() {
             </p>
           </div>
 
-          <div className="home-tech__grid reveal">
-            {TECHNOLOGIES.map((tech) => (
-              <div key={tech.name} className="home-tech__item">
+          <div className="home-tech__grid">
+            {TECHNOLOGIES.map((tech, i) => (
+              <div key={tech.name} className="home-tech__item reveal" style={{ transitionDelay: `${i * 0.05}s` }}>
                 <span className="home-tech__icon">{tech.icon}</span>
                 <span className="home-tech__name">{tech.name}</span>
               </div>

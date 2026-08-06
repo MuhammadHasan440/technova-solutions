@@ -21,7 +21,7 @@ function ServiceCard({ icon, title, description, color = '#FF7A00', index = 0, t
   return (
     <article
       className="service-card reveal"
-      style={{ animationDelay: `${index * 0.1}s` }}
+      style={{ transitionDelay: `${index * 0.1}s` }}
       id={`service-card-${index}`}
     >
       {/* Hover gradient border */}

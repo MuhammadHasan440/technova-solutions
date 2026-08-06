@@ -61,17 +61,7 @@ function Navbar({ theme, toggleTheme }) {
           {/* ── Logo ── */}
           <Link to="/" className="navbar__logo" onClick={closeMobileMenu}>
             <div className="navbar__logo-icon">
-              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect width="40" height="40" rx="10" fill="url(#logoGrad)" />
-                <path d="M10 14h20M10 20h14M10 26h20" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
-                <circle cx="28" cy="20" r="3" fill="white" />
-                <defs>
-                  <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40">
-                    <stop stopColor="#FF7A00" />
-                    <stop offset="1" stopColor="#FF4500" />
-                  </linearGradient>
-                </defs>
-              </svg>
+              <img src="/technova-favicon.svg" alt="TechNova Logo" style={{ width: '100%', height: '100%', display: 'block' }} />
             </div>
             <span className="navbar__logo-text">
               Tech<span className="navbar__logo-accent">Nova</span>
@@ -150,17 +140,7 @@ function Navbar({ theme, toggleTheme }) {
         <div className="mobile-menu__header">
           <Link to="/" className="navbar__logo" onClick={closeMobileMenu}>
             <div className="navbar__logo-icon navbar__logo-icon--sm">
-              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect width="40" height="40" rx="10" fill="url(#logoGrad2)" />
-                <path d="M10 14h20M10 20h14M10 26h20" stroke="white" strokeWidth="2.5" strokeLinecap="round" />
-                <circle cx="28" cy="20" r="3" fill="white" />
-                <defs>
-                  <linearGradient id="logoGrad2" x1="0" y1="0" x2="40" y2="40">
-                    <stop stopColor="#FF7A00" />
-                    <stop offset="1" stopColor="#FF4500" />
-                  </linearGradient>
-                </defs>
-              </svg>
+              <img src="/technova-favicon.svg" alt="TechNova Logo" style={{ width: '100%', height: '100%', display: 'block' }} />
             </div>
             <span className="navbar__logo-text">
               Tech<span className="navbar__logo-accent">Nova</span>
