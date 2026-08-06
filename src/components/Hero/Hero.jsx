@@ -82,10 +82,9 @@ function Hero() {
           <h1 className="hero__heading">
             We Build the
             <br />
-            <span className="hero__heading-gradient">AMMAR BAKRI</span>
+            <span className="hero__heading-gradient">Digital Future</span>
             <br />
             You Deserve
-            GHOP GHOP
           </h1>
 
           <p className="hero__description">
