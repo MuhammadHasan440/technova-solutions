@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="primary-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A00" />
+      <stop offset="100%" stop-color="#FF4500" />
+    </linearGradient>
+    <linearGradient id="secondary-gradient" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#FF8C1A" />
+      <stop offset="100%" stop-color="#FF7A00" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="120%" height="120%">
+      <feDropShadow dx="0" dy="15" stdDeviation="20" flood-color="#FF4500" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="128" fill="#111111" />
+  <rect width="512" height="512" rx="128" fill="url(#primary-gradient)" fill-opacity="0.05" />
+
+  <!-- Core Logo Element (Abstract T/Nova) -->
+  <g filter="url(#shadow)">
+    <!-- Vertical Pillar (The Foundation) -->
+    <rect x="216" y="220" width="80" height="180" rx="40" fill="url(#primary-gradient)" />
+    
+    <!-- Horizontal Crossbar (The Bridge/Tech) -->
+    <path d="M126 150 C 126 127.909 143.909 110 166 110 L 346 110 C 368.091 110 386 127.909 386 150 C 386 172.091 368.091 190 346 190 L 166 190 C 143.909 190 126 172.091 126 150 Z" fill="url(#secondary-gradient)" />
+    
+    <!-- Spark / Nova Accent (The Innovation) -->
+    <circle cx="346" cy="150" r="24" fill="#FFFFFF" />
+    <circle cx="166" cy="150" r="16" fill="#FFFFFF" fill-opacity="0.7" />
+  </g>
+</svg>
