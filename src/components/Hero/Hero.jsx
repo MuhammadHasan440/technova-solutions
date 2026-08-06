@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Icons from '../Icons/Icons.jsx';
 import './Hero.css';
+import HeroImage from "../../assets/new.jpg";
 
 /**
  * Hero - Full-screen animated hero section with:
@@ -78,7 +79,11 @@ function Hero() {
             <span className="hero__badge-dot" />
             <Icons.Rocket size={16} /> Next-Gen Technology Solutions
           </div>
-
+           <img
+  src={HeroImage}
+  alt="TechNova Hero"
+  className="hero__image"
+/>
           <h1 className="hero__heading">
             We Build the
             <br />
