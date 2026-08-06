@@ -1,5 +1,5 @@
 /* =======================================================
-   UserCard.css - API User Display Card Styles
+   UserCard.css - API User Display Card Styles (Responsive)
    ======================================================= */
 
 .user-card {
@@ -12,6 +12,8 @@
   gap: var(--spacing-md);
   transition: all var(--transition-base);
   animation: fadeInUp 0.5s ease both;
+  height: 100%;
+  min-height: 280px;
 }
 
 .user-card:hover {
@@ -20,7 +22,7 @@
   border-color: rgba(255,122,0,0.2);
 }
 
-/* Header */
+/* ===== HEADER ===== */
 .user-card__header {
   display: flex;
   align-items: center;
@@ -71,7 +73,7 @@
   font-weight: 500;
 }
 
-/* Badge */
+/* ===== BADGE ===== */
 .user-card__badge {
   display: flex;
   align-items: center;
@@ -94,14 +96,14 @@
   animation: pulse 2s ease-in-out infinite;
 }
 
-/* Divider */
+/* ===== DIVIDER ===== */
 .user-card__divider {
   border: none;
   border-top: 1px solid var(--color-border);
   margin: 0;
 }
 
-/* Details */
+/* ===== DETAILS ===== */
 .user-card__details {
   display: flex;
   flex-direction: column;
@@ -141,7 +143,7 @@
   color: var(--color-primary-dark);
 }
 
-/* Footer */
+/* ===== FOOTER ===== */
 .user-card__footer {
   display: flex;
   align-items: center;
@@ -164,6 +166,7 @@
   text-decoration: none;
   transition: all var(--transition-base);
   box-shadow: 0 3px 10px rgba(255,122,0,0.25);
+  white-space: nowrap;
 }
 
 .user-card__contact-btn:hover {
@@ -181,7 +184,225 @@
   text-overflow: ellipsis;
 }
 
-/* Dark Mode */
+/* =======================================================
+   RESPONSIVE BREAKPOINTS
+   ======================================================= */
+
+/* ===== TABLETS (768px - 1023px) ===== */
+@media (max-width: 1023px) {
+  .user-card {
+    padding: var(--spacing-lg);
+    min-height: 260px;
+  }
+
+  .user-card__avatar {
+    width: 44px;
+    height: 44px;
+    font-size: 1rem;
+  }
+
+  .user-card__name {
+    font-size: calc(var(--font-size-base) - 1px);
+  }
+
+  .user-card__company-catch {
+    max-width: 120px;
+  }
+}
+
+/* ===== MOBILE LARGE (600px - 767px) ===== */
+@media (max-width: 767px) {
+  .user-card {
+    padding: var(--spacing-md);
+    min-height: 240px;
+    border-radius: var(--radius-lg);
+  }
+
+  .user-card__header {
+    gap: var(--spacing-sm);
+  }
+
+  .user-card__avatar {
+    width: 40px;
+    height: 40px;
+    font-size: 0.875rem;
+    border-radius: var(--radius-md);
+  }
+
+  .user-card__name {
+    font-size: calc(var(--font-size-base) - 2px);
+  }
+
+  .user-card__id {
+    font-size: 0.625rem;
+  }
+
+  .user-card__badge {
+    font-size: 0.625rem;
+    padding: 0.15rem 0.5rem;
+  }
+
+  .user-card__details {
+    gap: 0.5rem;
+  }
+
+  .user-card__detail {
+    gap: 0.5rem;
+  }
+
+  .user-card__detail-icon {
+    font-size: 0.75rem;
+    width: 18px;
+  }
+
+  .user-card__detail-value {
+    font-size: 0.75rem;
+  }
+
+  .user-card__footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .user-card__contact-btn {
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+  }
+
+  .user-card__company-catch {
+    max-width: 100%;
+    text-align: center;
+    font-size: 0.625rem;
+  }
+
+  .user-card:hover {
+    transform: translateY(-3px);
+  }
+
+  .user-card:hover .user-card__avatar {
+    transform: scale(1.05) rotate(-3deg);
+  }
+}
+
+/* ===== MOBILE SMALL (320px - 599px) ===== */
+@media (max-width: 599px) {
+  .user-card {
+    padding: var(--spacing-sm);
+    min-height: 220px;
+    border-radius: var(--radius-md);
+    gap: 0.75rem;
+  }
+
+  .user-card__header {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .user-card__avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 0.75rem;
+  }
+
+  .user-card__identity {
+    min-width: 60%;
+  }
+
+  .user-card__name {
+    font-size: 0.875rem;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .user-card__id {
+    font-size: 0.5625rem;
+  }
+
+  .user-card__badge {
+    font-size: 0.5625rem;
+    padding: 0.1rem 0.4rem;
+    gap: 3px;
+  }
+
+  .user-card__badge-dot {
+    width: 4px;
+    height: 4px;
+  }
+
+  .user-card__detail-icon {
+    font-size: 0.6875rem;
+    width: 16px;
+  }
+
+  .user-card__detail-value {
+    font-size: 0.6875rem;
+  }
+
+  .user-card__contact-btn {
+    font-size: 0.6875rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .user-card__company-catch {
+    font-size: 0.5625rem;
+  }
+
+  .user-card:hover {
+    transform: translateY(-2px);
+  }
+
+  .user-card:hover .user-card__avatar {
+    transform: scale(1.02);
+  }
+
+  /* Card ke andar scroll agar content zyada ho */
+  .user-card__details {
+    max-height: 120px;
+    overflow-y: auto;
+  }
+
+  .user-card__details::-webkit-scrollbar {
+    width: 3px;
+  }
+
+  .user-card__details::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 10px;
+  }
+}
+
+/* ===== EXTRA SMALL (below 320px) ===== */
+@media (max-width: 319px) {
+  .user-card {
+    padding: 0.5rem;
+    min-height: 200px;
+  }
+
+  .user-card__avatar {
+    width: 30px;
+    height: 30px;
+    font-size: 0.625rem;
+  }
+
+  .user-card__name {
+    font-size: 0.75rem;
+  }
+
+  .user-card__detail-value {
+    font-size: 0.625rem;
+  }
+
+  .user-card__contact-btn {
+    font-size: 0.625rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
+
+/* =======================================================
+   DARK MODE SUPPORT
+   ======================================================= */
 [data-theme="dark"] .user-card {
   background: var(--color-surface);
   border-color: var(--color-border);
@@ -189,4 +410,59 @@
 
 [data-theme="dark"] .user-card:hover {
   background: var(--color-surface-2);
+}
+
+/* =======================================================
+   ANIMATIONS
+   ======================================================= */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+}
+
+/* =======================================================
+   ACCESSIBILITY - Reduced Motion
+   ======================================================= */
+@media (prefers-reduced-motion: reduce) {
+  .user-card {
+    animation: none;
+    transition: none;
+  }
+  
+  .user-card:hover {
+    transform: none;
+  }
+  
+  .user-card:hover .user-card__avatar {
+    transform: none;
+  }
+  
+  .user-card__badge-dot {
+    animation: none;
+  }
+  
+  .user-card__contact-btn {
+    transition: none;
+  }
+  
+  .user-card__contact-btn:hover {
+    transform: none;
+  }
 }
